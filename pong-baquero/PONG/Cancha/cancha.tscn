@@ -1,0 +1,31 @@
+[gd_scene format=3 uid="uid://bpjsxopqr2hyl"]
+
+[ext_resource type="Texture2D" uid="uid://cmro7sv24ov6p" path="res://PONG/assets/cancha.jpg" id="1_hrwlj"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_51x0o"]
+size = Vector2(1152, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_hrwlj"]
+size = Vector2(1152, 6)
+
+[node name="Node2D" type="Node2D" unique_id=21041043]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1336160347]
+position = Vector2(579, 324)
+scale = Vector2(0.80872923, 0.7367347)
+texture = ExtResource("1_hrwlj")
+
+[node name="ParedSuperior" type="StaticBody2D" parent="." unique_id=320507992]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ParedSuperior" unique_id=297144447]
+position = Vector2(576, 3)
+shape = SubResource("RectangleShape2D_51x0o")
+debug_color = Color(0.94913, 0.072691835, 0.54058343, 0.41960785)
+
+[node name="ParedInferior" type="StaticBody2D" parent="." unique_id=1361310662]
+position = Vector2(1151, 646)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="ParedInferior" unique_id=2090517111]
+position = Vector2(-575, -1)
+shape = SubResource("RectangleShape2D_hrwlj")
+debug_color = Color(0.00026664435, 0.52736753, 0.99999994, 0.41960785)
